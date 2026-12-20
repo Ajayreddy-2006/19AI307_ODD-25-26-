@@ -68,4 +68,3 @@ public class MagicalElevator {
 
 ## RESULT:
 Therefore the program has been executed successfully.
-Correct Answer: A. Aaromaley
